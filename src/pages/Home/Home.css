@@ -1,22 +1,22 @@
-section{
+.section__home{
   background: linear-gradient(
 		-30deg,
 		var(--primary) 40%,
 		var(--secondary)
-  )
+  );
 }
 
-.main-title{
+.title__home{
   font-family: var(--default-font);
   font-weight: 700;
 }
 
-.index-image{
+.image__home{
   max-width: 300px;
   overflow: hidden;
 }
 
-.linguages {
+.linguages__home {
   margin: 0 auto;
   max-width: 400px;
   display: flex;
@@ -26,12 +26,12 @@ section{
   gap: 20px;
 }
 
-.linguages i {
+.linguages__home i {
   font-size: 40px;
   transition: var(--transition);
   cursor: pointer;
 }
 
-.linguages i:hover {
+.linguages__home i:hover {
   transform: scale(1.2);
 }

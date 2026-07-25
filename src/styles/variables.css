@@ -38,6 +38,7 @@
 	--info:          #0dcaf0;
 
 	--transition: 0.3s;
+	--max-width: 1200px;
 	--default-font: Arial, Helvetica, sans-serif;
 	--font-logo: 'Brother Signature';
 }

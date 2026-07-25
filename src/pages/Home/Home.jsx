@@ -3,16 +3,16 @@ import './Home.css'
 import meIndexImg from '../../assets/images/me-index.jpeg'
 
 function Home(){
-	return <>
-		<section>
+	return (
+		<section className="section__home">
 			<Header page={'home'}/>
-			<div className="container d-md-flex py-5 gap-5 align-items-center justify-content-around">
+			<div className="container d-md-flex py-5 gap-5 align-items-center justify-content-around" style={{maxWidth : 'var(--max-width)'}}>
 				<div>
 					<div className="text-center mt-3">
-						<h1 className="main-title m-0 p-0 display-3">Full-stack <br className="d-none d-md-block" />Developer</h1>
+						<h1 className="title__home m-0 p-0 display-3">Full-stack <br className="d-none d-md-block" />Developer</h1>
 						<p className="fs-4">Linguagens</p>
 					</div>
-					<div className="linguages">
+					<div className="linguages__home">
 						<i className="devicon-html5-plain colored"></i>
 						<i className="devicon-css3-plain colored"></i>
 						<i className="devicon-javascript-plain colored"></i>
@@ -27,12 +27,12 @@ function Home(){
 						<i className="devicon-git-plain colored"></i>
 					</div>
 				</div>
-				<div className="index-image d-none d-md-block">
+				<div className="image__home d-none d-md-block">
 					<img className="w-100 h-100 object-fit-cover" src={meIndexImg} />
 				</div>
 			</div>
 		</section>
-	</>
+	)
 }
 
 export default Home
