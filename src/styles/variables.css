@@ -1,3 +1,11 @@
+@font-face {
+    font-family: 'Brother Signature';
+    src: url('../assets/fonts/BrotherSignature/BrotherSignature.ttf') format('truetype');
+    src: url('../assets/fonts/BrotherSignature/BrotherSignature.otf') format('truetype');
+    src: url('../assets/fonts/BrotherSignature/BrotherSignature.woff') format('truetype');
+    src: url('../assets/fonts/BrotherSignature/BrotherSignature.woff2') format('truetype');
+}
+
 :root{
     --primary-bold:  #9c2e0a;
     --primary-900:   #b23c0f;
@@ -23,7 +31,7 @@
 
     --background:    #eeeeee;
     --black:         #000000;
-    --default-color: #444466;
+    --default-color: #333344;
     --grey:          #a5a5a5;
     --warning:       #ffc107;
     --alert:         #e60000;
