@@ -5,7 +5,7 @@ import meIndexImg from '../../assets/images/me-index.jpeg'
 function Home(){
 	return <>
 		<section>
-			<Header />
+			<Header page={'home'}/>
 			<div className="container d-md-flex py-5 gap-5 align-items-center justify-content-around">
 				<div>
 					<div className="text-center mt-3">

@@ -10,6 +10,11 @@
 }
 
 @media(min-width: 768px){
+	.activated{
+		color: var(--primary-900);
+		border-bottom: 2px solid var(--primary-900);
+	}
+
 	.nav-link:hover{
 		color: var(--primary-200);
 		border-bottom: 2px solid var(--primary-200);
@@ -17,8 +22,10 @@
 }
 
 @media(max-width: 767px){
-	.nav-link{
-		padding: 0 0 0 10px;
+	.activated{
+		color: var(--primary-400);
+		border-left: 3px solid var(--primary-400);
+		padding-left: 10px;
 	}
 
 	.nav-link:hover{
