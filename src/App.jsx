@@ -3,6 +3,7 @@ import Home from "./pages/Home/Home"
 import About from "./pages/about/About"
 import Footer from "./components/Footer/Footer"
 import Header from "./components/Header/Header"
+import Contact from "./pages/Contact/Contact"
 
 function App() {
   return (
@@ -12,6 +13,7 @@ function App() {
           <Routes>
             <Route path="/" element={<Home />} />
             <Route path="/about" element={<><Header page='about'/><About /></>} />
+            <Route path="/contact" element={<><Header page='contact'/><Contact /></>} />
           </Routes>
         </main>
 

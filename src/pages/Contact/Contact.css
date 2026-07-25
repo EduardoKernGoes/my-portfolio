@@ -1,0 +1,13 @@
+.section__contact{
+  font-size: 1.4rem;
+}
+
+.strong__contact{
+  color: var(--alert);
+}
+
+.description__contact{
+  resize: none;
+  height: 400px;
+  overflow-x: none;
+}
