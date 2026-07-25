@@ -1,0 +1,7 @@
+@font-face {
+    font-family: 'Brother Signature';
+    src: url('/module-2/exercise-lists/assets/fonts/brother-signature/Brother-Signature.ttf') format('truetype');
+    src: url('/module-2/exercise-lists/assets/fonts/brother-signature/Brother-Signature.otf') format('truetype');
+    src: url('/module-2/exercise-lists/assets/fonts/brother-signature/Brother-Signature.woff') format('truetype');
+    src: url('/module-2/exercise-lists/assets/fonts/brother-signature/Brother-Signature.woff2') format('truetype');
+}
