@@ -1,0 +1,12 @@
+footer{
+  background-color: var(--black);
+}
+
+.social-networks{
+  color: var(--grey);
+  transition: var(--transition);
+}
+
+.social-networks:hover{
+  color: var(--primary-100);
+}
