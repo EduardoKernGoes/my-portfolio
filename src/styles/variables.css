@@ -1,43 +1,43 @@
 @font-face {
-    font-family: 'Brother Signature';
-    src: url('../assets/fonts/BrotherSignature/BrotherSignature.ttf') format('truetype');
-    src: url('../assets/fonts/BrotherSignature/BrotherSignature.otf') format('truetype');
-    src: url('../assets/fonts/BrotherSignature/BrotherSignature.woff') format('truetype');
-    src: url('../assets/fonts/BrotherSignature/BrotherSignature.woff2') format('truetype');
+	font-family: 'Brother Signature';
+	src: url('../assets/fonts/BrotherSignature/BrotherSignature.ttf') format('truetype');
+	src: url('../assets/fonts/BrotherSignature/BrotherSignature.otf') format('truetype');
+	src: url('../assets/fonts/BrotherSignature/BrotherSignature.woff') format('truetype');
+	src: url('../assets/fonts/BrotherSignature/BrotherSignature.woff2') format('truetype');
 }
 
 :root{
-    --primary-bold:  #9c2e0a;
-    --primary-900:   #b23c0f;
-    --primary-800:   #c84715;
-    --primary-700:   #cc4e1a;
-    --primary-600:   #e65a1c;
-    --primary:       #ef6f3e;
-    --primary-400:   #f38855;
-    --primary-300:   #f7a16c;
-    --primary-200:   #fbb983;
-    --primary-100:   #ffd29a;
-    --white:         #ffffff;
-    --secondary-100: #d1e6fd;
-    --secondary-200: #a8cdfa;
-    --secondary-300: #80b4f8;
-    --secondary-400: #5798f5;
-    --secondary:     #307ef2;
-    --secondary-600: #206ad6;
-    --secondary-700: #1958b5;
-    --secondary-800: #154c9e;
-    --secondary-900: #0f3978;
-    --secondary-bold:#0b2a59;
+	--primary-bold:  #9c2e0a;
+	--primary-900:   #b23c0f;
+	--primary-800:   #c84715;
+	--primary-700:   #cc4e1a;
+	--primary-600:   #e65a1c;
+	--primary:       #ef6f3e;
+	--primary-400:   #f38855;
+	--primary-300:   #f7a16c;
+	--primary-200:   #fbb983;
+	--primary-100:   #ffd29a;
+	--white:         #ffffff;
+	--secondary-100: #d1e6fd;
+	--secondary-200: #a8cdfa;
+	--secondary-300: #80b4f8;
+	--secondary-400: #5798f5;
+	--secondary:     #307ef2;
+	--secondary-600: #206ad6;
+	--secondary-700: #1958b5;
+	--secondary-800: #154c9e;
+	--secondary-900: #0f3978;
+	--secondary-bold:#0b2a59;
 
-    --background:    #eeeeee;
-    --black:         #000000;
-    --default-color: #333344;
-    --grey:          #a5a5a5;
-    --warning:       #ffc107;
-    --alert:         #e60000;
-    --info:          #0dcaf0;
+	--background:    #eeeeee;
+	--black:         #000000;
+	--default-color: #333344;
+	--grey:          #a5a5a5;
+	--warning:       #ffc107;
+	--alert:         #e60000;
+	--info:          #0dcaf0;
 
-    --transition: 0.3s;
-    --default-font: Arial, Helvetica, sans-serif;
-    --font-logo: 'Brother Signature';
+	--transition: 0.3s;
+	--default-font: Arial, Helvetica, sans-serif;
+	--font-logo: 'Brother Signature';
 }

@@ -1,15 +1,29 @@
 .logo{
-    font-family: var(--font-logo);
-    font-size: clamp(40px, 4vw, 80px);
+	font-family: var(--font-logo);
+	font-size: clamp(40px, 4vw, 80px);
 }
 
 .nav-link{
-    font-size: 1.2rem;
-    font-weight: 500;
-    transition: var(--transition);
+	font-size: 1.2rem;
+	font-weight: 500;
+	transition: var(--transition);
 }
 
-.nav-link:hover{
-    color: var(--primary-200);
-    border-bottom: 2px solid var(--primary-200);
+@media(min-width: 768px){
+	.nav-link:hover{
+		color: var(--primary-200);
+		border-bottom: 2px solid var(--primary-200);
+	}
+}
+
+@media(max-width: 767px){
+	.nav-link{
+		padding: 0 0 0 10px;
+	}
+
+	.nav-link:hover{
+		padding-left: 10px;
+		color: var(--primary-200);
+		border-left: 3px solid var(--primary-200);
+	}
 }

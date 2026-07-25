@@ -1,21 +1,31 @@
 *{
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
+	margin: 0;
+	padding: 0;
+	box-sizing: border-box;
 }
 
 body{
-    background: var(--background);
-    font-family: var(--default-font);
-    color: var(--default-color);
-    line-height: 1.6;
-    transition: background 0.3s, color 0.3s;
+	background: var(--background);
+	font-family: var(--default-font);
+	color: var(--default-color);
+	line-height: 1.6;
+	transition: background var(--transition), color var(--transition);
+}
+
+.app-container{
+	display: flex;
+	flex-direction: column;
+	min-height: 100vh;
+}
+
+main{
+  flex: 1;
 }
 
 a{
-    text-decoration: none;
+  text-decoration: none;
 }
 
 ul{
-    list-style: none;
+  list-style: none;
 }

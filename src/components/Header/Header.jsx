@@ -12,7 +12,7 @@ function Header(){
 					</button>
 					
 					<div id="navbarNav" className="collapse navbar-collapse justify-content-end">
-						<ul className="navbar-nav gap-3">
+						<ul className="navbar-nav gap-3 pt-3 pt-md-0">
 							<li className="nav-item">    
 								<a className="nav-link" href="/module-2/exercise-lists/index.html">Home</a>
 							</li>
