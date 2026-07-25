@@ -1,0 +1,37 @@
+section{
+  background: linear-gradient(
+		-30deg,
+		var(--primary) 40%,
+		var(--secondary)
+  )
+}
+
+.main-title{
+  font-family: var(--default-font);
+  font-weight: 700;
+}
+
+.index-image{
+  max-width: 300px;
+  overflow: hidden;
+}
+
+.linguages {
+  margin: 0 auto;
+  max-width: 400px;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+}
+
+.linguages i {
+  font-size: 40px;
+  transition: var(--transition);
+  cursor: pointer;
+}
+
+.linguages i:hover {
+  transform: scale(1.2);
+}
